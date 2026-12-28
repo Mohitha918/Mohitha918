@@ -5,7 +5,7 @@
 ## 💻 What I'm Learning
 
 - Python
-- Java
+- Data analysis
 - Git & GitHub
 - Bioinformatics
 - Computational Biology
