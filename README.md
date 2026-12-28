@@ -1,32 +1,51 @@
 # 👋 Hi, I'm Mohitha Shruthi
 
-🧬 I'm a Bioinformatics student interested in the intersection of biology, programming, and computational biology.
+🧬 **B.Tech CSE (Bioinformatics) Student | VIT Vellore**
 
-## 💻 What I'm Learning
+I'm a Bioinformatics student interested in the intersection of biology, programming, and computational research. I enjoy exploring how computational methods and data analysis can help solve biological problems.
 
-- Python
-- Data analysis
-- Git & GitHub
-- Bioinformatics
-- Computational Biology
+## 💻 Technical Skills & Interests
+
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy, Statistical Analysis
+- **Tools:** Git, GitHub, VS Code
+- **Areas of Interest:** Bioinformatics, Computational Biology, Genomics, Molecular Biology
 
 ## 🧬 My Projects
 
-### DNA Sequence Analyzer
+### 1. DNA Sequence Analyzer
+
 A Python-based tool for analyzing DNA sequences.
 
-Features:
+**Features:**
+
 - DNA sequence validation
-- Base counting
+- Nucleotide base counting
 - GC content calculation
 - Reverse complement calculation
 
-🔗 Check out the project in my pinned repositories!
+### 2. Gene Expression Analysis
+
+A bioinformatics project involving differential gene expression analysis of cancer and normal samples.
+
+**Highlights:**
+
+- Gene expression data preprocessing
+- Data quality assessment
+- Statistical analysis using the t-test
+- Identification of differentially expressed genes
+- Upregulated and downregulated gene analysis
 
 ## 🌱 Currently Learning
 
-I'm currently building my programming skills and exploring how computational methods can be applied to biological problems.
+- Strengthening Python programming skills
+- Exploratory Data Analysis (EDA)
+- Statistical methods in bioinformatics
+- Computational approaches to biological research
 
 ## 🎯 My Goal
 
-To build strong skills in programming and bioinformatics through projects, open-source contributions, and continuous learning.
+To develop strong computational and analytical skills in bioinformatics, work on meaningful biological research problems, and contribute to projects at the intersection of biology and technology.
+
+##
+
